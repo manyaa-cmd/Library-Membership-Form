@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Membership Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <div class="logo">📚</div>
+        <h1>Library Membership Form</h1>
+        <p>Register today and begin your reading journey.</p>
+    </header>
+
+    <form id="membershipForm">
+
+        <div class="section-title">Personal Information</div>
+
+        <div class="form-grid">
+            <div class="field">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="field">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" required>
+            </div>
+
+            <div class="field">
+                <label for="gender">Gender</label>
+                <select id="gender">
+                    <option value="">Select gender</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Other</option>
+                    <option>Prefer not to say</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="occupation">Occupation *</label>
+                <select id="occupation" required>
+                    <option value="">Select occupation</option>
+                    <option>Student</option>
+                    <option>Working Professional</option>
+                    <option>Teacher</option>
+                    <option>Researcher</option>
+                    <option>Other</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="section-title">Contact Information</div>
+
+        <div class="form-grid">
+            <div class="field">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">Mobile Number *</label>
+                <input type="tel" id="phone" placeholder="Enter mobile number"
+                       pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="field full">
+                <label for="address">Residential Address *</label>
+                <textarea id="address" rows="3" placeholder="Enter your full address" required></textarea>
+            </div>
+        </div>
+
+        <div class="section-title">Membership Details</div>
+
+        <div class="form-grid">
+            <div class="field">
+                <label for="membership">Membership Type *</label>
+                <select id="membership" required>
+                    <option value="">Choose membership</option>
+                    <option>Student Membership</option>
+                    <option>Regular Membership</option>
+                    <option>Annual Membership</option>
+                    <option>Senior Citizen Membership</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="duration">Membership Duration *</label>
+                <select id="duration" required>
+                    <option value="">Choose duration</option>
+                    <option>3 Months</option>
+                    <option>6 Months</option>
+                    <option>1 Year</option>
+                </select>
+            </div>
+
+            <div class="field full">
+                <label>Preferred Book Categories</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="category" value="Fiction"> Fiction</label>
+                    <label><input type="checkbox" name="category" value="Science"> Science</label>
+                    <label><input type="checkbox" name="category" value="Technology"> Technology</label>
+                    <label><input type="checkbox" name="category" value="History"> History</label>
+                    <label><input type="checkbox" name="category" value="Biography"> Biography</label>
+                    <label><input type="checkbox" name="category" value="Literature"> Literature</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">Additional Information</div>
+
+        <div class="field">
+            <label for="purpose">Why would you like to join our library?</label>
+            <textarea id="purpose" rows="3" placeholder="Tell us briefly about your reading interests..."></textarea>
+        </div>
+
+        <div class="agreement">
+            <label>
+                <input type="checkbox" id="agree" required>
+                I confirm that the information provided is accurate and agree to follow the library rules and regulations. *
+            </label>
+        </div>
+
+        <div class="buttons">
+            <button type="submit" class="submit-btn">Submit Application</button>
+            <button type="reset" class="reset-btn">Clear Form</button>
+        </div>
+
+        <p id="message" role="status"></p>
+
+    </form>
+
+    <footer>
+        <p>LIBRARY MEMBERSHIP REGISTRATION • Thank you for joining us!</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f0f8;
+    padding: 35px 15px;
+    color: #34354b;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(65, 57, 100, 0.10);
+}
+
+.header {
+    text-align: center;
+    padding: 35px 20px;
+    background: linear-gradient(120deg, #ded9f5, #d8e9f5);
+}
+
+.logo {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.header h1 {
+    color: #4c4777;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.header p {
+    color: #696b85;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+form {
+    padding: 30px 40px;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #655b96;
+    padding-bottom: 9px;
+    margin: 23px 0 16px;
+    border-bottom: 2px solid #e8e4f4;
+}
+
+.section-title:first-child {
+    margin-top: 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px 22px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.field.full {
+    grid-column: span 2;
+}
+
+.field label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #50516b;
+    margin-bottom: 7px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #dcd9e9;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    color: #41425b;
+    background: #fcfbff;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #9d91cf;
+    box-shadow: 0 0 0 3px rgba(157, 145, 207, 0.13);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 12px;
+    background: #f8f7fc;
+    border-radius: 8px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.checkbox-group input,
+.agreement input {
+    width: auto;
+    accent-color: #8174b7;
+}
+
+.agreement {
+    margin-top: 15px;
+    padding: 14px;
+    border-radius: 8px;
+    background: #f2f0fa;
+}
+
+.agreement label {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #55556d;
+}
+
+.agreement input {
+    margin-top: 4px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 11px 23px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.submit-btn {
+    background: #8174b7;
+    color: white;
+}
+
+.reset-btn {
+    background: #e9e6f3;
+    color: #595477;
+}
+
+#message {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #438b78;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    background: #f7f6fb;
+    color: #88849f;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 600px) {
+    form {
+        padding: 24px 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .field.full {
+        grid-column: span 1;
+    }
+
+    .checkbox-group {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+}
